@@ -1,6 +1,6 @@
-# expense_tracker
+# Expense_tracker
 
-A new Flutter project.
+Expense Tracker is a smart, secure, and visually elegant expense tracker app built using Flutter
 
 ## Getting Started
 
